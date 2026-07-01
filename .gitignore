@@ -1,0 +1,11 @@
+/.git
+/.github
+/.idea
+/dist
+/docs
+/node_modules
+opencode.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+/CLAUDE.md
+/AGENTS.md

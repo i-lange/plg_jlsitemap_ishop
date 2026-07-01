@@ -1,0 +1,12 @@
+{
+  "name": "plg_jlsitemap_ishop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "zip": "node pack.mjs"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}
